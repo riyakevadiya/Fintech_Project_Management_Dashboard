@@ -157,15 +157,15 @@ Fintech_Project_Management_Dashboard/
 
 ### 1. Executive Dashboard
 
-![Executive Dashboard](images/executive-dashboard.png)
+![Executive Dashboard](images/executive-dashboard.png.png)
 
 ### 2. Resource & Cost Analysis
 
-![Resource & Cost Analysis](images/resource-cost-analysis.png)
+![Resource & Cost Analysis](images/resource-cost-analysis.png.png)
 
 ### 3. Operational Insights
 
-![Operational Insights](images/operational-insights.png)
+![Operational Insights](images/operational-insights.png.png)
 
 ---
 
