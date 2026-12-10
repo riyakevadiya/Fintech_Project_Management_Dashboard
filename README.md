@@ -153,15 +153,23 @@ Fintech_Project_Management_Dashboard/
 7. Explore the dashboard using available filters, slicers, and interactive visualizations.
 
 ## 📄 Dashboard Preview
+## 📸 Dashboard Preview
 
-A PDF version of the dashboard is included in this repository:
+### 1. Executive Dashboard
 
-`rk_fintech_project_mgmt_dashboard.pdf`
+![Executive Dashboard](images/executive-dashboard.png)
 
-It contains all three dashboard pages:
-- Executive Dashboard
-- Resource & Cost Analysis
-- Operational Insights
+### 2. Resource & Cost Analysis
+
+![Resource & Cost Analysis](images/resource-cost-analysis.png)
+
+### 3. Operational Insights
+
+![Operational Insights](images/operational-insights.png)
+
+---
+
+Explore the complete interactive dashboard by downloading the PBIX file from this repository.
 
 ## 👩‍💻 Author
 
